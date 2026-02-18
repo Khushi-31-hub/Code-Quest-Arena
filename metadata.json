@@ -1,0 +1,5 @@
+{
+  "name": "CodeQuest Arena",
+  "description": "A high-performance programming quiz platform featuring dynamic question generation via Gemini AI, covering Python, JavaScript, Java, and C++.",
+  "requestFramePermissions": []
+}
